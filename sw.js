@@ -11,7 +11,9 @@
 //     sigue arrancando con el HTML viejo guardado en caché.
 // v6: sábado nuevo (mantenimiento activo: fuerza de flare + flex, 1 h).
 // v7: pantalla de mentalidad al abrir (una vez al día).
-const CACHE_NAME = 'airflare-v7';
+// v8: lunes nuevo v2.1 (ingle y pike dinámicos sin pelota, escalera a la 2ª
+//     vuelta de airflare, pike pasivo con contraer-relajar al final).
+const CACHE_NAME = 'airflare-v8';
 
 // Archivos que se pre-cachean (recursos estáticos que raramente cambian).
 // Incluimos el HTML principal para que el primer arranque ya quede offline-ready.

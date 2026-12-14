@@ -4407,8 +4407,8 @@ body.water-on .timer-section.glass-card { background-color: rgba(255, 255, 255, 
             </div>
             <button class="btn-day-arrow" id="btn-next-day" onclick="goToNextDay()" title="Día siguiente">›</button>
           </div>
-          <h2 id="day-subtitle" class="text-glow">Power principal (Airflare técnico)</h2>
-          <p id="day-desc">Día clave de técnica de Airflare con foco en el aterrizaje silencioso y el rebote elástico.</p>
+          <h2 id="day-subtitle" class="text-glow">Airflare técnico: la 1ª perfecta y el puente a la 2ª</h2>
+          <p id="day-desc">Día clave de airflare: la 1ª vuelta perfecta y el 1½ como puente a la 2ª.</p>
           <button class="btn-menu-dia" id="btn-menu-dia" onclick="openMenuDelDia()">
             <span class="btn-menu-dia-icon">🍽️</span>
             <span>Menú del día</span>
@@ -4435,7 +4435,7 @@ body.water-on .timer-section.glass-card { background-color: rgba(255, 255, 255, 
       <section class="day-metrics-bar">
         <div class="metric-card">
           <span class="metric-label">Duración total</span>
-          <span class="metric-value" id="day-duration">1h 50 min – 2h 00 min</span>
+          <span class="metric-value" id="day-duration">1h 35 min – 1h 45 min</span>
         </div>
         <div class="metric-card">
           <span class="metric-label">Sistema</span>
@@ -4736,9 +4736,9 @@ body.water-on .timer-section.glass-card { background-color: rgba(255, 255, 255, 
 const ROUTINE_DATA = {
   // ===== LUNES =================================================================
   "lunes": {
-    title: "Lunes", subtitle: "Power principal (Airflare técnico)",
-    desc: "Día clave de técnica de Airflare. Foco en aterrizaje silencioso y rebote elástico. Sistema neuromuscular de alta calidad. Si la fatiga aparece antes del min 90, parar.",
-    duration: "1h 50 min – 2h 00 min", system: "Neuromuscular de alta calidad",
+    title: "Lunes", subtitle: "Airflare técnico: la 1ª perfecta y el puente a la 2ª",
+    desc: "Día clave de airflare: la 1ª vuelta perfecta y el 1½ como puente a la 2ª. Calentamiento por módulos, con ingle y pike dinámicos y sin pelota en las piernas. Semáforo de ingle: si la cosaca o la rana dan más de 3/10, hoy sin flares. Entrenas solo, así que el trípode hace de entrenador. Para el power si 2 intentos seguidos salen pesados o si la muñeca pasa de 3/10. Al final, pike pasivo con contraer-relajar.",
+    duration: "1h 35 min – 1h 45 min", system: "Neuromuscular de alta calidad",
     menu: {
       kcal: 2599, protein: 173,
       meals: [
@@ -4751,17 +4751,31 @@ const ROUTINE_DATA = {
     },
     exercises: [
       {
+        name: "Subir temperatura",
+        block: "Calentamiento",
+        steps: [
+          { id: "ln_0_0", label: "Toprock suave + saltitos en el sitio o jumping jacks, hasta notar calor", type: "timer", duration: 180 },
+        ],
+        technique: [
+          "Toprock suave mezclado con saltitos en el sitio o jumping jacks. Empieza al 30 % y termina al 60 %: al acabar tienes que notar calor. Todavía nada de suelo ni de flares. 3 min."
+        ],
+        breathing: "Respira por la nariz. Si te ahogas, vas demasiado rápido: esto es subir la temperatura, no cansarte.",
+        errors: ["Saltártelo para ganar tiempo: el tendón del aductor y la muñeca rinden mejor con el cuerpo caliente.", "Ir a tope desde el primer segundo: la intensidad sube poco a poco."],
+        tips: ["Pon la música de la sesión: el toprock suave también es técnica.", "Si entrenas en un sitio frío, haz 4-5 min en lugar de 3."],
+        alternatives: "Sin espacio para saltar: comba suave o subir y bajar escaleras."
+      },
+      {
         name: "Protocolo de muñecas — COMPLETO",
         block: "Calentamiento",
         steps: [
-          { id: "lu_0_0", label: "Círculos de muñeca suaves — ambos sentidos", type: "timer", duration: 120 },
-          { id: "lu_0_1", label: "Extensión pasiva — mano izquierda (sin rebotar)", type: "timer", duration: 90 },
-          { id: "lu_0_2", label: "Extensión pasiva — mano derecha (sin rebotar)", type: "timer", duration: 90 },
-          { id: "lu_0_3", label: "Flexión pasiva — ambas manos (dorso en el suelo)", type: "timer", duration: 60 },
-          { id: "lu_0_4", label: "Puño apretado → extensión de dedos en abanico", type: "reps", reps: "2 × 15 reps" },
-          { id: "lu_0_5", label: "Pronación / Supinación con mancuerna 1-2 kg", type: "reps", reps: "2 × 20 reps controladas" },
-          { id: "lu_0_6", label: "Compresión con pelota de lacrosse — palma izquierda", type: "timer", duration: 60 },
-          { id: "lu_0_7", label: "Compresión con pelota de lacrosse — palma derecha", type: "timer", duration: 60 },
+          { id: "ln_1_0", label: "Círculos de muñeca suaves — ambos sentidos", type: "timer", duration: 120 },
+          { id: "ln_1_1", label: "Extensión pasiva — mano izquierda (sin rebotar)", type: "timer", duration: 90 },
+          { id: "ln_1_2", label: "Extensión pasiva — mano derecha (sin rebotar)", type: "timer", duration: 90 },
+          { id: "ln_1_3", label: "Flexión pasiva — ambas manos (dorso en el suelo)", type: "timer", duration: 60 },
+          { id: "ln_1_4", label: "Puño apretado → extensión de dedos en abanico", type: "reps", reps: "2 × 15 reps" },
+          { id: "ln_1_5", label: "Pronación / Supinación con mancuerna 1-2 kg", type: "reps", reps: "2 × 20 reps controladas" },
+          { id: "ln_1_6", label: "Compresión con pelota de lacrosse — palma izquierda", type: "timer", duration: 60 },
+          { id: "ln_1_7", label: "Compresión con pelota de lacrosse — palma derecha", type: "timer", duration: 60 },
         ],
         technique: [
           "Círculos de muñeca suaves — 2 min en ambos sentidos. Movimientos amplios y lentos.",
@@ -4779,164 +4793,223 @@ const ROUTINE_DATA = {
         alternatives: "Si hay dolor previo: extensión pasiva contra la pared a 60° (menos carga). Si el dolor persiste 3 días, salta el bloque power."
       },
       {
-        name: "Protocolo de ingle y cadera",
-        block: "Calentamiento",
-        steps: [
-          { id: "lu_1_0", label: "Mariposa sentado con inclinación adelante — serie 1", type: "timer", duration: 90 },
-          { id: "lu_1_1", label: "Mariposa sentado con inclinación adelante — serie 2", type: "timer", duration: 90 },
-          { id: "lu_1_2", label: "Zancada baja con rotación de tronco — izquierda × 2", type: "timer", duration: 60 },
-          { id: "lu_1_3", label: "Zancada baja con rotación de tronco — derecha × 2", type: "timer", duration: 60 },
-          { id: "lu_1_4", label: "Apertura lateral en suelo (straddle parcial, espalda recta)", type: "timer", duration: 120 },
-          { id: "lu_1_5", label: "90/90 hip switch — serie 1", type: "reps", reps: "10 cambios lentos" },
-          { id: "lu_1_6", label: "90/90 hip switch — serie 2", type: "reps", reps: "10 cambios lentos" },
-          { id: "lu_1_7", label: "Fire hydrant en cuadrupedia — lado izquierdo × 2", type: "reps", reps: "2 × 15 reps" },
-          { id: "lu_1_8", label: "Fire hydrant en cuadrupedia — lado derecho × 2", type: "reps", reps: "2 × 15 reps" },
-          { id: "lu_1_9", label: "Pelota de tenis/lacrosse en psoas — lado izquierdo", type: "timer", duration: 120 },
-          { id: "lu_1_10", label: "Pelota de tenis/lacrosse en psoas — lado derecho", type: "timer", duration: 120 },
-        ],
-        technique: "1) Mariposa: empuja los muslos hacia el suelo activamente. 2) Zancada baja: pierna delantera 90°, rota tronco hacia ella y luego fuera. 3) Straddle: espalda recta sin forzar. 4) 90/90: una pierna 90° delante, otra detrás, cambia de lado controlado. 5) Fire hydrant: cadera de apoyo FIJA. 6) Pelota en psoas: boca abajo, presión suave-moderada.",
-        breathing: "Estiramientos largos: 4s inhalar por la nariz, 8s exhalar por la boca (activa parasimpático). En fire hydrant y 90/90: exhala en el esfuerzo concéntrico.",
-        errors: ["Mariposa con rebotes de codos: el aductor responde a presión sostenida, no a vibración.", "No empujar activamente los muslos: pierdes la fuerza protectora de la ingle.", "Saltar la pelota en el psoas: es el causante #1 de la 'ingle dura' en el airflare."],
-        tips: ["Test antes de empezar: zancada baja completa sin dolor. Si hay dolor >3/10, no hagas airflare hoy.", "Si encuentras un punto sensible en el psoas, mantén 90s hasta que baje a <3/10.", "En invierno o tras horas sentado, dobla los tiempos del 90/90."],
-        alternatives: "Si la mariposa duele en el pubis: rana modificada apoyada en codos. Si 90/90 es imposible, hazlo contra la pared."
-      },
-      {
         name: "Rotaciones escapulares + círculos de hombro",
         block: "Calentamiento",
         steps: [
-          { id: "lu_2_0", label: "Rotaciones escapulares hacia atrás (omóplatos abajo y al centro)", type: "reps", reps: "15 reps" },
-          { id: "lu_2_1", label: "Rotaciones escapulares hacia adelante", type: "reps", reps: "15 reps" },
-          { id: "lu_2_2", label: "Círculos de hombro en cruz — hacia adelante (pequeños + grandes)", type: "reps", reps: "10 pequeños + 10 grandes" },
-          { id: "lu_2_3", label: "Círculos de hombro en cruz — hacia atrás", type: "reps", reps: "10 pequeños + 10 grandes" },
-          { id: "lu_2_4", label: "Activación del serrato: plancha alta, sube/baja pecho con escápulas", type: "reps", reps: "15 reps lentas" },
+          { id: "ln_2_0", label: "Rotaciones escapulares hacia atrás (omóplatos abajo y al centro)", type: "reps", reps: "15 reps" },
+          { id: "ln_2_1", label: "Rotaciones escapulares hacia adelante", type: "reps", reps: "15 reps" },
+          { id: "ln_2_2", label: "Círculos de hombro en cruz — hacia adelante (pequeños + grandes)", type: "reps", reps: "10 pequeños + 10 grandes" },
+          { id: "ln_2_3", label: "Círculos de hombro en cruz — hacia atrás", type: "reps", reps: "10 pequeños + 10 grandes" },
+          { id: "ln_2_4", label: "Activación del serrato: plancha alta, sube/baja pecho con escápulas", type: "reps", reps: "15 reps lentas" },
         ],
         technique: "De pie, brazos colgando: rotaciones escapulares grandes. Círculos de hombro con BRAZOS EN CRUZ (no colgando). Activación del serrato: plancha alta sin doblar codos, el pecho sube/baja únicamente con el movimiento escapular.",
         breathing: "Respiración natural. En la activación del serrato, exhala al protraer (subir el pecho).",
         errors: ["Círculos de hombro con brazos colgando: trabaja el deltoides pero no la escápula.", "Encoger los hombros hacia las orejas: lo contrario de lo necesario en el airflare.", "Pasar este bloque con prisa: sin él, el catching arm responde con 50 ms de retraso."],
-        tips: ["Visualiza que separas los omóplatos al máximo y luego intentas pellizcar un lápiz entre ellos.", "Crujidos sin dolor son normales. Crujido con dolor → para y consulta."],
+        tips: ["Visualiza que separas los omóplatos al máximo y luego intentas pellizcar un lápiz entre ellos.", "Si el hombro avisa, añade rotación externa con banda: 2 × 15.", "Crujidos sin dolor son normales. Crujido con dolor → para y consulta."],
         alternatives: "Si el hombro está irritado: band pull-aparts con banda elástica ligera, 3 × 15 reps."
       },
       {
-        name: "Flares lentos × 5 cada lado — activación técnica",
+        name: "Ingle y cadera dinámica (sin pelota)",
+        block: "Calentamiento",
+        steps: [
+          { id: "ln_3_0", label: "Balanceo lateral de pierna en la pared, cada vez más amplio — izquierda", type: "reps", reps: "12 balanceos" },
+          { id: "ln_3_1", label: "Balanceo lateral de pierna — derecha", type: "reps", reps: "12 balanceos" },
+          { id: "ln_3_2", label: "Sentadilla cosaca lenta — serie 1 (talón abajo, pierna estirada con la punta arriba)", type: "reps", reps: "5 por lado" },
+          { id: "ln_3_3", label: "Sentadilla cosaca lenta — serie 2 (un poco más abajo)", type: "reps", reps: "5 por lado" },
+          { id: "ln_3_4", label: "90/90 con cambio de lado", type: "reps", reps: "10 cambios lentos" },
+          { id: "ln_3_5", label: "CARs de cadera en cuadrupedia — lado izquierdo (cadera de apoyo quieta)", type: "reps", reps: "3 círculos de 5 s" },
+          { id: "ln_3_6", label: "CARs de cadera en cuadrupedia — lado derecho", type: "reps", reps: "3 círculos de 5 s" },
+          { id: "ln_3_7", label: "Rana dinámica: atrás y adelante, 2 s al fondo", type: "reps", reps: "10 balanceos" },
+          { id: "ln_3_8", label: "Aductor isométrico: cojín o toalla entre las rodillas, aprieta al 60-70 %", type: "reps", reps: "6 × 5 s" },
+          { id: "ln_3_9", label: "🚦 Semáforo de ingle: si la cosaca o la rana pasaron de 3/10 → hoy sin flares", type: "reps", reps: "Puntúa 0-10" },
+        ],
+        technique: [
+          "Balanceo lateral, pierna izquierda: de cara a la pared, con las dos manos apoyadas. Balancea la pierna de lado a lado por delante del cuerpo, cada vez más amplio. Tronco quieto y cadera mirando a la pared. 12 balanceos.",
+          "Balanceo lateral, pierna derecha: igual. El rango lo da la cadera, no el giro del tronco. 12 balanceos.",
+          "Sentadilla cosaca, serie 1: pies muy abiertos. Baja hacia un lado doblando esa rodilla, con el talón en el suelo. La otra pierna queda estirada, con la punta del pie hacia arriba. Baja en 2-3 s, sube y cambia de lado. 5 por lado.",
+          "Sentadilla cosaca, serie 2: igual, bajando un poco más que en la serie 1. En la ingle de la pierna estirada tiene que notarse estiramiento, nunca pinchazo junto al pubis. 5 por lado.",
+          "90/90 con cambio: sentado, una pierna doblada a 90° delante y la otra a 90° al lado. Gira las dos rodillas a la vez hacia el otro lado, con el tronco alto y sin manos si puedes. 10 cambios lentos.",
+          "CARs de cadera, lado izquierdo: en cuadrupedia, lleva la rodilla al pecho, ábrela al lado, llévala atrás y vuelve, dibujando el círculo más grande posible. 5 s por círculo, con la cadera de apoyo quieta. 3 círculos.",
+          "CARs de cadera, lado derecho: igual. Si la pelvis se mueve, el círculo es demasiado grande. 3 círculos de 5 s.",
+          "Rana dinámica: rodillas abiertas, espinillas paralelas y antebrazos en el suelo. Lleva la cadera atrás hacia los talones, quédate 2 s al fondo y vuelve adelante. 10 balanceos, entrando un poco más cada vez.",
+          "Aductor isométrico: tumbado boca arriba, rodillas dobladas y un cojín o una toalla enrollada entre ellas. Aprieta 5 s al 60-70 % (sin dolor) y suelta 5 s. 6 veces.",
+          "Semáforo de ingle: puntúa del 0 al 10 lo que notaste en la cosaca y en la rana. 3 o menos: todo normal. Más de 3: hoy NADA de flares, tampoco los de la activación. El airflare sí, porque no carga la ingle (si no duele)."
+        ],
+        breathing: "Exhala al bajar en la cosaca y al entrar en la rana; inhala al volver. En el isométrico, exhala mientras aprietas: no aguantes el aire.",
+        errors: ["Rebotar en la cosaca o en la rana: la ingle gana rango con control, no con rebotes.", "Levantar el talón en la cosaca: la carga se va a la rodilla y no al aductor.", "Apretar al 100 % en el isométrico: hoy toca preparar el tendón, no cansarlo. 60-70 %."],
+        tips: ["La cosaca y la rana son tu test del día: si dan más de 3/10, hoy sin flares.", "El isométrico va al final a propósito: prepara el tendón del aductor, justo donde te dolía, antes de cargarlo.", "Sin cojín: una toalla bien enrollada o una sudadera doblada."],
+        alternatives: "Si la cosaca molesta: hazla agarrado a una silla o bajando menos. Si el 90/90 cuesta mucho: apoya las manos detrás."
+      },
+      {
+        name: "Pike dinámico",
+        block: "Calentamiento",
+        steps: [
+          { id: "ln_4_0", label: "Balanceo frontal de pierna, subiendo la altura — izquierda", type: "reps", reps: "12 balanceos" },
+          { id: "ln_4_1", label: "Balanceo frontal de pierna — derecha", type: "reps", reps: "12 balanceos" },
+          { id: "ln_4_2", label: "Paseo del elefante — serie 1", type: "timer", duration: 40 },
+          { id: "ln_4_3", label: "Paseo del elefante — serie 2", type: "timer", duration: 40 },
+          { id: "ln_4_4", label: "Gusano (inchworm) con las piernas rectas", type: "reps", reps: "5 reps" },
+          { id: "ln_4_5", label: "Pike pulses sentado: manos junto a las rodillas, talones arriba 1 s", type: "reps", reps: "10 reps" },
+        ],
+        technique: [
+          "Balanceo frontal, pierna izquierda: de lado a la pared, con una mano apoyada. Balancea la pierna recta adelante y atrás, más alto cada vez. Espalda recta: que no se redondee para subir más. 12 balanceos.",
+          "Balanceo frontal, pierna derecha: igual, con la punta del pie hacia arriba y la rodilla bloqueada. 12 balanceos.",
+          "Paseo del elefante: de pie en pike, con las manos en el suelo o en las espinillas. Dobla una rodilla y estira la otra empujando el talón al suelo; alterna sin parar. 40 s.",
+          "Paseo del elefante, serie 2: igual, con las manos un poco más cerca de los pies. Dóblate desde la cadera, con la espalda larga. 40 s.",
+          "Gusano: de pie, pliégate y camina con las manos hasta la plancha. Luego acerca los pies a pasitos sin doblar las rodillas, hasta donde llegues. 5 repeticiones.",
+          "Pike pulses: sentado con las piernas juntas y rectas, manos en el suelo junto a las rodillas. Despega los dos talones del suelo y aguanta 1 s arriba. 10 veces. Si no despegan, una pierna cada vez."
+        ],
+        breathing: "Exhala al plegarte en el gusano y en el paseo del elefante. En los pike pulses, exhala al subir las piernas.",
+        errors: ["Redondear la espalda para llegar más abajo: el pike se hace desde la cadera, con la espalda larga.", "Doblar las rodillas en el gusano: si no llegas, acerca menos los pies.", "Estirar en estático largo aquí: antes del power se calienta en dinámico. El rango se gana al final, en la vuelta a la calma."],
+        tips: ["Los pike pulses son compresión activa: lo que mantiene las piernas arriba en el airflare.", "Apunta cuántos pulses te salen con los dos talones arriba: es tu referencia de pike activo."],
+        alternatives: "Si los isquiotibiales están muy duros: paseo del elefante con las manos en una silla o un banco. Pike pulses con las manos junto a la cadera (más fácil)."
+      },
+      {
+        name: "Activación de airflare",
         block: "Activación",
         steps: [
-          { id: "lu_3_0", label: "Flares lentos al 50% — lado 1 (5 reps, 30s pausa entre cada uno)", type: "reps", reps: "5 reps muy lentas" },
-          { id: "lu_3_1", label: "Flares lentos al 50% — lado 2 (5 reps, 30s pausa entre cada uno)", type: "reps", reps: "5 reps muy lentas" },
+          { id: "ln_5_0", label: "Patada a pino en straddle: cadera encima de los hombros 1-2 s", type: "reps", reps: "5 reps" },
+          { id: "ln_5_1", label: "Medio airflare: entrada + 1ª recepción y bajas a los pies (20 s entre reps)", type: "reps", reps: "4 reps" },
+          { id: "ln_5_2", label: "Flares lentos — lado 1 (solo con el semáforo de ingle en verde)", type: "reps", reps: "2 reps" },
+          { id: "ln_5_3", label: "Flares lentos — lado 2 (solo con el semáforo en verde)", type: "reps", reps: "2 reps" },
         ],
-        technique: "Flares al 50% de velocidad. Foco en: empuje del brazo, apertura del straddle en el aire, paso por encima del hombro y recepción suave. 30 segundos de pausa entre cada repetición (no entre los 5 en bloque).",
-        breathing: "Inhala antes de iniciar cada flare, exhala con soplido controlado durante toda la rotación para activar el core.",
-        errors: ["Empezar a velocidad real: estás frío, riesgo máximo de lesión.", "Encadenarlos sin pausa: buscas activación neural, no acondicionamiento.", "Cadera floja o hombros tensos en el 2º o 3º: detente y vuelve a calentar."],
-        tips: ["Graba estos flares lentos: son tu termómetro. Cadera baja o straddle pobre = el bloque de power será peor.", "Visualiza cada flare lento como un airflare con aterrizaje silencioso en cada apoyo."],
-        alternatives: "Si los flares lentos te enfrían en vez de activarte: 3 series de 6-step rápido × 30 seg."
+        technique: [
+          "Patada a pino en straddle: manos en el suelo y brazos rectos. Patea hasta llevar la cadera encima de los hombros, con las piernas abiertas. Aguanta 1-2 s y baja controlado. 5 repeticiones.",
+          "Medio airflare: haces la entrada y la 1ª recepción y bajas a los pies. Brazo recto y cadera arriba al recibir. 20 s entre repeticiones. 4 repeticiones.",
+          "Flares lentos, lado 1: al 50 %, straddle ancho y cadera alta. Solo si la ingle dio 3/10 o menos. 2 flares.",
+          "Flares lentos, lado 2: igual. Cuentan para el máximo de 16 flares del día. 2 flares."
+        ],
+        breathing: "Inhala antes de la patada y exhala al llegar arriba. En el medio airflare, exhalación corta al recibir.",
+        errors: ["Patada a pino con los brazos doblados: el airflare pide brazo recto desde la primera repetición.", "Hacer el airflare completo aquí: es activación, la 1ª vuelta va en el bloque de power.", "Hacer los flares con el semáforo de ingle en rojo."],
+        tips: ["Sustituye a los 5 flares lentos por lado de antes: menos carga para la ingle y más transferencia al airflare.", "Si la patada a pino sale con la cadera baja, haz 2 más antes de seguir."],
+        alternatives: "Si la muñeca avisa: patada a pino contra la pared y 2 medios airflares en lugar de 4. Con el semáforo en rojo: sin flares y el resto igual."
       },
       {
-        name: "Drill de caída controlada",
+        name: "Airflare 1 vuelta con foco (20-30 s entre reps)",
         block: "Power",
         steps: [
-          { id: "lu_4_0", label: "Serie 1 — Pausa 0.3-0.5s en el apoyo (cadera alta, codo 15-20°)", type: "reps", reps: "6 reps" },
-          { id: "lu_4_1", label: "💤 Descanso", type: "rest", duration: 90 },
-          { id: "lu_4_2", label: "Serie 2 — Pausa 0.5s controlada", type: "reps", reps: "6 reps" },
-          { id: "lu_4_3", label: "💤 Descanso", type: "rest", duration: 90 },
-          { id: "lu_4_4", label: "Serie 3 — Pausa 0.5s controlada", type: "reps", reps: "6 reps" },
+          { id: "ln_6_0", label: "Serie 1 · consigna: BRAZO RECTO, empuja el suelo (grábala)", type: "reps", reps: "3 reps" },
+          { id: "ln_6_1", label: "💤 Descanso — mira el vídeo de la S1", type: "rest", duration: 90 },
+          { id: "ln_6_2", label: "Serie 2 · consigna: CADERA ENCIMA DEL HOMBRO al recibir", type: "reps", reps: "3 reps" },
+          { id: "ln_6_3", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_6_4", label: "Serie 3 · consigna: V ANCHA y piernas vivas (grábala y compárala con la S1)", type: "reps", reps: "3 reps" },
         ],
-        technique: "Airflare normal pero con pausa consciente de 0.3-0.5s en el apoyo del primer brazo. Durante la pausa: cadera alta, codo flexionado solo 15-20°, mirada al techo. Luego empuja el suelo activamente y termina la rotación. Es un airflare con freno de mano, no velocidad real.",
-        breathing: "Inhala antes de iniciar, exhala con 'tss' sostenido durante toda la rotación, incluyendo la pausa (mantiene el core comprimido y la cadera alta).",
-        errors: ["Pausar con la cadera baja: entrenas el error exacto que quieres corregir.", "Codo flexionado más de 20°: la amortiguación se convierte en colapso. El codo es muelle, no bisagra.", "6 reps seguidas sin pausa entre intentos: no das tiempo al sistema a procesar el feedback."],
-        tips: ["Grábate en cámara lenta (240fps): ¿la cadera está al menos a la altura del hombro durante la pausa?", "Si resistes 0.5s, tu fuerza isométrica de hombro está lista. Si te caes, necesitas más handstand holds.", "Imagina que el suelo te empuja a ti, no tú al suelo. Activa mejor el serrato."],
-        alternatives: "Si no puedes pausar sin caer: handstand cara a pared con pausa. O apoyo de una mano en handstand durante 3s."
+        technique: "Airflare de 1 vuelta, con una sola consigna por serie y nada más en la cabeza. S1: brazo recto, empuja el suelo con el hombro sin doblar el codo. S2: en cada recepción, la cadera encima del hombro. S3: V ancha, con las piernas vivas (activas, no colgando). 20-30 s entre repeticiones. Graba la S1 y la S3 con el trípode (ángulo 3/4 frontal, a la altura de la cadera) y compáralas.",
+        breathing: "Inhala antes de entrar. Exhala corto y fuerte ('tss') en cada apoyo de mano. Entre repeticiones, 2-3 respiraciones lentas.",
+        errors: ["Pensar en las 3 consignas a la vez: una por serie. El cuerpo aprende una corrección cada vez.", "Encadenar repeticiones sin pausa: 20-30 s entre una y otra para que cada intento sea de calidad.", "Doblar el codo al recibir: frena la vuelta. La 2ª vuelta necesita brazo recto y rebote."],
+        tips: ["Compara el vídeo de la S1 con el de la S3: ¿la cadera llega más alta?", "Limpia = brazo recto, cadera por encima del hombro y sin golpe al recibir. Para subir de nivel: 8 de 10 limpias.", "Si 2 intentos seguidos salen pesados, se acabó el bloque: pasa a los saltos de mano a mano."],
+        alternatives: "Si la muñeca pasa de 3/10: fuera el power hoy. Haz solo la vuelta a la calma."
       },
       {
-        name: "Airflare con banda elástica en cadera",
+        name: "Airflare 1½ — el puente a la 2ª",
         block: "Power",
         steps: [
-          { id: "lu_5_0", label: "Verificar anclaje de la banda (18-25 kg de asistencia)", type: "reps", reps: "Verificar antes de empezar" },
-          { id: "lu_5_1", label: "Serie 1 — Airflares asistidos encadenados", type: "reps", reps: "4 ciclos (2-4 vueltas)" },
-          { id: "lu_5_2", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_5_3", label: "Serie 2 — Airflares asistidos encadenados", type: "reps", reps: "4 ciclos" },
-          { id: "lu_5_4", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_5_5", label: "Serie 3 — Airflares asistidos encadenados", type: "reps", reps: "4 ciclos" },
+          { id: "ln_7_0", label: "Serie 1 · vuelta completa + 1 apoyo más (recibe y empuja) → sales a los pies", type: "reps", reps: "2 reps" },
+          { id: "ln_7_1", label: "💤 Descanso", type: "rest", duration: 120 },
+          { id: "ln_7_2", label: "Serie 2 · con intención de seguir, no de aterrizar", type: "reps", reps: "2 reps" },
+          { id: "ln_7_3", label: "💤 Descanso — mira el vídeo", type: "rest", duration: 120 },
+          { id: "ln_7_4", label: "Serie 3 · la siguiente mano baja ANTES que las piernas", type: "reps", reps: "2 reps" },
+          { id: "ln_7_5", label: "💤 Descanso", type: "rest", duration: 120 },
+          { id: "ln_7_6", label: "Serie 4 · al acabar, apunta cuántas salieron limpias de 8", type: "reps", reps: "2 reps" },
         ],
-        technique: "Banda elástica fuerte por barra alta, el otro extremo en las caderas. Tensión: 18-25 kg (para pesar unos 58-65 kg). Ejecuta airflares encadenando 2, 3 o 4 vueltas. Foco en el ritmo del cambio de brazos sin el castigo del peso completo.",
-        breathing: "Patrón continuo: exhalación corta y rítmica en cada apoyo de mano (como boxeador soltando jabs) para sincronizar el core.",
-        errors: ["Confiarse en la banda y bajar la calidad técnica: compensa el peso, no la técnica.", "Banda demasiado tensa (>30 kg): la mecánica cambia y entrenas un patrón inservible.", "Banda mal anclada: peligro de caída. Verifica siempre la solidez."],
-        tips: ["Primera serie: busca el 'punto dulce' — debe sentirse que el aire pesa, pero no que vuelas.", "Cuando logres 4 vueltas limpias asistidas en 2 sesiones seguidas, reduce la tensión un 20%.", "Pide a alguien que grabe desde el lateral para verificar la altura de la cadera."],
-        alternatives: "Sin banda: airflares sobre colchoneta de gimnasia para amortiguar. Máximo 12 intentos por serie."
+        technique: "Haces la vuelta completa y un apoyo más: recibes con la mano, empujas el suelo como si fueras a por la 2ª y sales a los pies. Cada repetición con intención de seguir, no de 'aterrizar'. Lo que encadena la 2ª es el látigo de mano: la siguiente mano baja ANTES de que caigan las piernas. Apunta en las notas cuántas salen limpias de 8 (brazo recto, cadera por encima del hombro y sin golpe).",
+        breathing: "Exhalación corta en cada apoyo, también en el apoyo extra. Ese 'tss' de más es el que te ayuda a empujar.",
+        errors: ["Recibir el apoyo extra con el codo doblado: es justo lo que hace caer la 2ª vuelta.", "Pensar en aterrizar: la cabeza decide antes que el cuerpo. Ve a por la 2ª y sal a los pies solo al final.", "Seguir después de 2 repeticiones pesadas seguidas: para el bloque."],
+        tips: ["Si en el apoyo extra la cadera ya va baja, deja caer las piernas y sal a los pies o sentado. Es un intento válido, no un fracaso.", "Marca con cinta un círculo pequeño donde caen las manos: si te desplazas, pierdes la vuelta.", "5 de 8 limpias o más = hoy toca intentar las 2 vueltas."],
+        alternatives: "Si no sale ninguna limpia: vuelve a 1 vuelta con la consigna 'brazo recto'. Colchoneta (si tienes): donde cae la cadera al fallar, nunca debajo de las manos."
       },
       {
-        name: "Thomas en paralelas — hold aéreo 3 s",
+        name: "Intentos de 2 vueltas (si el 1½ sale 5 de 8)",
         block: "Power",
         steps: [
-          { id: "lu_6_0", label: "Serie 1 — Thomas hold 3s (cadera alta, hombros activos)", type: "reps", reps: "5 reps × 3s hold" },
-          { id: "lu_6_1", label: "💤 Descanso", type: "rest", duration: 90 },
-          { id: "lu_6_2", label: "Serie 2 — Thomas hold 3s", type: "reps", reps: "5 reps × 3s hold" },
-          { id: "lu_6_3", label: "💤 Descanso", type: "rest", duration: 90 },
-          { id: "lu_6_4", label: "Serie 3 — Thomas hold 3s", type: "reps", reps: "5 reps × 3s hold" },
-          { id: "lu_6_5", label: "💤 Descanso", type: "rest", duration: 90 },
-          { id: "lu_6_6", label: "Serie 4 — Thomas hold 3s", type: "reps", reps: "5 reps × 3s hold" },
+          { id: "ln_8_0", label: "🚦 ¿El 1½ salió limpio 5 de 8 o más? SÍ → 2 vueltas. NO → plan B: 1½ en los intentos 1-4 y salta el 5 y el 6", type: "reps", reps: "SÍ / NO" },
+          { id: "ln_8_1", label: "Intento 1", type: "reps", reps: "1 intento" },
+          { id: "ln_8_2", label: "💤 Descanso", type: "rest", duration: 120 },
+          { id: "ln_8_3", label: "Intento 2", type: "reps", reps: "1 intento" },
+          { id: "ln_8_4", label: "💤 Descanso — revisa el vídeo de los 2 últimos intentos", type: "rest", duration: 120 },
+          { id: "ln_8_5", label: "Intento 3", type: "reps", reps: "1 intento" },
+          { id: "ln_8_6", label: "💤 Descanso", type: "rest", duration: 120 },
+          { id: "ln_8_7", label: "Intento 4", type: "reps", reps: "1 intento" },
+          { id: "ln_8_8", label: "💤 Descanso — revisa el vídeo de los 2 últimos intentos", type: "rest", duration: 120 },
+          { id: "ln_8_9", label: "Intento 5", type: "reps", reps: "1 intento" },
+          { id: "ln_8_10", label: "💤 Descanso", type: "rest", duration: 120 },
+          { id: "ln_8_11", label: "Intento 6 · al acabar, apunta en las notas: 2 vueltas, X de 6", type: "reps", reps: "1 intento" },
         ],
-        technique: "En paralelas bajas (30-40 cm): sube a posición de Thomas (cuerpo horizontal, una pierna delante, otra detrás, brazos rectos). Mantén 3s con cadera alta y hombros activos empujando hacia abajo. Baja controlado, cambia de lado y repite.",
-        breathing: "Inhala antes de subir. Exhala lento durante los 3s de hold (el 'tss' del karateka). La exhalación mantiene el core activo.",
-        errors: ["Cadera caída en el hold: el ejercicio pierde el 80% de valor. Si no aguantas 3s con cadera alta, haz 2s.", "Hombros encogidos hacia las orejas: colapso de escápula. Activa la depresión escapular primero.", "Mirar al suelo: la cabeza baja redondea la espalda y cae la cadera. Mira al frente o ligeramente arriba."],
-        tips: ["Si dominas las series, añade 1s extra la semana siguiente (progresión por tiempo).", "Visualiza que tienes una bola de billar en el ombligo y la mantienes al máximo de altura.", "Paralelas bajas > altas porque el rango de error es menor."],
-        alternatives: "Sin paralelas: Thomas en el suelo con manos planas. Regresión: Tucked Thomas (piernas dobladas)."
+        technique: "Solo si el 1½ salió limpio en 5 de 8 o más. Hasta 6 intentos de 2 vueltas, con 2 min entre intentos. Revisa el vídeo cada 2 intentos y quédate con una sola corrección. Si en el 2º apoyo la cadera ya va baja, sal a los pies o sentado: no fuerces la 2ª. Plan B (el 1½ no llegó a 5 de 8): haz 1½ en los intentos 1 a 4 (son las 2 series más de 1½) y salta el 5 y el 6.",
+        breathing: "Inhala antes de entrar. Una exhalación corta en cada apoyo: el ritmo de la respiración marca el ritmo de las manos.",
+        errors: ["Seguir después de 2 intentos pesados seguidos: se acabó el bloque.", "Cambiar 3 cosas a la vez después de ver el vídeo: una corrección por sesión.", "Forzar la 2ª con la cadera baja: así es como se cae mal. Sal a los pies."],
+        tips: ["Ir a por la 2ª con la intención de una 3ª hace que la 2ª deje de ser 'el final'.", "Para subir de nivel: 5 de 8 en 2 vueltas, dos jueves seguidos.", "Muñeca por encima de 3/10: fuera el power."],
+        alternatives: "Si la muñeca o el hombro avisan: quédate en 1½ (plan B) o termina el power aquí."
       },
       {
-        name: "Windmill → Airflare 1v → Windmill",
+        name: "Saltos de mano a mano en pike elevado",
         block: "Power",
         steps: [
-          { id: "lu_7_0", label: "Set 1 — Windmill → Airflare 1v → 2 Windmills de salida", type: "reps", reps: "3 ejecuciones (30s pausa entre cada una)" },
-          { id: "lu_7_1", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_7_2", label: "Set 2", type: "reps", reps: "3 ejecuciones" },
-          { id: "lu_7_3", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_7_4", label: "Set 3", type: "reps", reps: "3 ejecuciones" },
-          { id: "lu_7_5", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_7_6", label: "Set 4", type: "reps", reps: "3 ejecuciones" },
-          { id: "lu_7_7", label: "💤 Descanso", type: "rest", duration: 120 },
-          { id: "lu_7_8", label: "Set 5", type: "reps", reps: "3 ejecuciones" },
+          { id: "ln_9_0", label: "Serie 1 · pies en el cajón, cadera alta, brazo recto: ta-ta-ta", type: "reps", reps: "10 contactos" },
+          { id: "ln_9_1", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_9_2", label: "Serie 2 · empuja desde el hombro", type: "reps", reps: "10 contactos" },
+          { id: "ln_9_3", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_9_4", label: "Serie 3 · recibe firme y rebota sin pausa", type: "reps", reps: "10 contactos" },
         ],
-        technique: "Inicia con windmill normal. En la 3ª vuelta, transiciona a airflare (1 vuelta) y al aterrizar, encadena 2 windmills de salida. El objetivo es mantener la inercia rotacional sin perder altura.",
-        breathing: "Exhalaciones cortas sincronizadas con cada apoyo de mano. Si te quedas sin aire, reduce el volumen. La fatiga respiratoria precede a la muscular.",
-        errors: ["Frenar antes del airflare: pierdes la inercia que hace fácil el movimiento.", "Aterrizar con cadera baja y forzar el windmill de salida: programa un mal patrón motor.", "3 ejecuciones seguidas sin pausa: haz 30s entre cada intento del mismo set."],
-        tips: ["Si la transición sale forzada: practica la entrada en seco (kick-up con apoyo de manos) 20 veces antes.", "Grábate desde ángulo 3/4 frontal para ver si pierdes la altura en la transición."],
-        alternatives: "Si la transición es muy difícil: windmill → halo → windmill (sin fase aérea) para construir el patrón."
+        technique: "Pies en un cajón o un banco y la cadera alta, casi encima de los hombros (pike elevado). Pasa el peso a una mano y 'salta' a la otra con el brazo recto, empujando desde el hombro. Recibe firme y rebota sin pausa: ta-ta-ta. Es el empuje y la recepción del airflare sin el giro.",
+        breathing: "Exhalación corta en cada contacto, como en el airflare.",
+        errors: ["Doblar los codos al recibir: es un salto con el brazo recto, el empuje sale del hombro.", "Bajar la cadera: por debajo de los hombros pierde la transferencia al airflare.", "Seguir con la muñeca por encima de 3/10."],
+        tips: ["Al principio, despega las manos solo 2-3 cm: la altura llega con las semanas.", "Piensa en 'empujar el suelo lejos' en cada contacto: es la misma sensación que encadena la 2ª vuelta.", "Si el cajón se mueve, apóyalo contra la pared."],
+        alternatives: "Más fácil: en plancha con los pies en el suelo, con el mismo ritmo."
       },
       {
-        name: "Flares continuos hasta fallo técnico",
+        name: "Flares de calidad (máx. 16 en el día)",
         block: "Power",
         steps: [
-          { id: "lu_8_0", label: "Serie 1 — Flares encadenados hasta caída técnica (15-25 objetivo)", type: "reps", reps: "Al fallo técnico (¡PARA antes de caer!)" },
-          { id: "lu_8_1", label: "💤 Descanso", type: "rest", duration: 180 },
-          { id: "lu_8_2", label: "Serie 2 — Flares encadenados", type: "reps", reps: "Al fallo técnico" },
-          { id: "lu_8_3", label: "💤 Descanso", type: "rest", duration: 180 },
-          { id: "lu_8_4", label: "Serie 3 — Flares encadenados (última: 1 menos de lo que puedas)", type: "reps", reps: "Al fallo técnico" },
+          { id: "ln_10_0", label: "Serie 1 · straddle ancho y cadera alta (solo con el semáforo de ingle en verde)", type: "reps", reps: "3 flares" },
+          { id: "ln_10_1", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_10_2", label: "Serie 2", type: "reps", reps: "3 flares" },
+          { id: "ln_10_3", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_10_4", label: "Serie 3", type: "reps", reps: "3 flares" },
+          { id: "ln_10_5", label: "💤 Descanso", type: "rest", duration: 90 },
+          { id: "ln_10_6", label: "Serie 4 · con los de la activación suman 16: el máximo de hoy", type: "reps", reps: "3 flares" },
         ],
-        technique: "Flares encadenados manteniendo calidad técnica. PARA en el momento exacto en que la calidad decae (cadera baja, hombros encogidos, pies rozando el suelo), no cuando llegues al fallo físico total.",
-        breathing: "La mayoría de bboys élite: una exhalación rítmica cada 2 flares (no en cada uno). Encuentra tu ritmo.",
-        errors: ["Seguir hasta caerte: tu cerebro asociará el flare con la caída.", "Obsesionarse con el número: la calidad técnica dicta el final, no el conteo.", "Si haces menos que la semana pasada con la misma calidad: hay fatiga acumulada."],
-        tips: ["Pide a alguien que te diga 'PARA' cuando observe caída técnica visible. No eres un juez fiable desde dentro.", "En la última serie, haz 1 flare menos de lo que sientas que puedes. Mentalidad ganadora."],
-        alternatives: "Si las muñecas están cansadas: sustituye la 3ª serie por circuito (6-step → flare ×5 → 6-step) × 90s."
+        technique: "Flares de calidad, no de volumen: series de 3 con straddle ancho y cadera alta. Corta la serie en cuanto la cadera baje o los pies rocen el suelo. Con los 4 de la activación suman 16, el máximo del día para tu ingle.",
+        breathing: "Una exhalación rítmica cada 1-2 flares. No aguantes el aire.",
+        errors: ["Encadenar más de 3: con volumen, el flare es lo que más carga tu ingle.", "Hacerlos con la ingle por encima de 3/10: hoy sin flares.", "Cerrar el straddle cuando llega el cansancio: mejor cortar la serie."],
+        tips: ["Sube como mucho un 30 % por semana, solo si los 2 días siguientes no hay molestia y sin pasar de 18 en una sesión.", "Graba una serie: ¿la cadera está a la altura de los hombros?"],
+        alternatives: "Semáforo en rojo: hoy sin flares. Pasa directamente a la vuelta a la calma."
       },
       {
-        name: "Vuelta a la calma — estiramientos y recuperación",
+        name: "Vuelta a la calma — pike pasivo, ingle y muñecas",
         block: "Vuelta calma",
         steps: [
-          { id: "lu_9_0", label: "Mariposa con peso: disco 5 kg sobre cada rodilla (sin empujar con manos)", type: "timer", duration: 240 },
-          { id: "lu_9_1", label: "Estiramiento psoas en zancada profunda — lado izquierdo × 2", type: "timer", duration: 90 },
-          { id: "lu_9_2", label: "Estiramiento psoas en zancada profunda — lado derecho × 2", type: "timer", duration: 90 },
-          { id: "lu_9_3", label: "Estiramiento psoas — izquierdo (2ª serie)", type: "timer", duration: 90 },
-          { id: "lu_9_4", label: "Estiramiento psoas — derecho (2ª serie)", type: "timer", duration: 90 },
-          { id: "lu_9_5", label: "Foam roller — aductor izquierdo (rodar lento, pausar en puntos sensibles)", type: "timer", duration: 120 },
-          { id: "lu_9_6", label: "Foam roller — aductor derecho", type: "timer", duration: 120 },
-          { id: "lu_9_7", label: "Foam roller — TFL (izq + der)", type: "timer", duration: 60 },
-          { id: "lu_9_8", label: "Flexión pasiva de muñecas en suelo — serie 1 (cuadrupedia, dorso al suelo)", type: "timer", duration: 60 },
-          { id: "lu_9_9", label: "Flexión pasiva de muñecas — serie 2", type: "timer", duration: 60 },
-          { id: "lu_9_10", label: "Contraste frío (8-12°C) / caliente (38-40°C) en muñecas — 2 ciclos de 30s+30s", type: "timer", duration: 120 },
+          { id: "ln_11_0", label: "Pike sentado · contraer-relajar (3 ciclos: 30 s estira → 6 s empuja talones → entra más)", type: "timer", duration: 120 },
+          { id: "ln_11_1", label: "Pierna recta tumbado con toalla · contraer-relajar — izquierda (2 ciclos)", type: "timer", duration: 80 },
+          { id: "ln_11_2", label: "Pierna recta tumbado con toalla · contraer-relajar — derecha (2 ciclos)", type: "timer", duration: 80 },
+          { id: "ln_11_3", label: "Pike de pie colgando — serie 1 (rodillas bloqueadas)", type: "timer", duration: 30 },
+          { id: "ln_11_4", label: "Pike de pie colgando — serie 2", type: "timer", duration: 30 },
+          { id: "ln_11_5", label: "Pancake · contraer-relajar (3 ciclos: 30 s estira → 6 s empuja → entra más)", type: "timer", duration: 120 },
+          { id: "ln_11_6", label: "Rana relajada, cadera hacia atrás (6/10)", type: "timer", duration: 90 },
+          { id: "ln_11_7", label: "Flexor de cadera en zancada — izquierda (glúteo de atrás apretado)", type: "timer", duration: 45 },
+          { id: "ln_11_8", label: "Flexor de cadera en zancada — derecha", type: "timer", duration: 45 },
+          { id: "ln_11_9", label: "Flexión pasiva de muñecas en suelo — serie 1 (cuadrupedia, dorso al suelo)", type: "timer", duration: 60 },
+          { id: "ln_11_10", label: "Flexión pasiva de muñecas — serie 2", type: "timer", duration: 60 },
+          { id: "ln_11_11", label: "Contraste frío (8-12°C) / caliente (38-40°C) en muñecas — 2 ciclos de 30s+30s", type: "timer", duration: 120 },
         ],
-        technique: "Mariposa con peso pasivo (sin empujar). Psoas: rodilla trasera apoyada, glúteo trasero activo, pelvis adelante, brazo arriba. Foam roller: lento con pausa en puntos sensibles. Contraste: frío 30s, caliente 30s, termina en frío.",
-        breathing: "Respiración diafragmática (4s inhalar nariz, 8s exhalar boca). Los músculos ceden con cada exhalación.",
-        errors: ["Empujar rodillas con manos en la mariposa: anula el efecto del peso pasivo.", "Arquear la lumbar en el psoas: comprime discos. Glúteo trasero muy activo.", "Saltar la flexión pasiva de muñecas: vital para prevenir tendinopatías en 4-6 semanas."],
-        tips: ["Si las muñecas están muy cargadas: flexión pasiva sentado en silla apoyando en mesa (menos peso).", "Aplica crema antiinflamatoria (árnica) después del contraste para resetear las muñecas."],
-        alternatives: "Sin agua fría/caliente para el contraste: pack de gel frío 10 min."
+        technique: [
+          "Pike sentado · contraer-relajar, 3 ciclos. Piernas juntas y rectas, espalda larga: dóblate desde la cadera hasta 6-7/10. Cada ciclo: 30 s quieto en el rango → 6 s empujando los talones contra el suelo al 30-40 %, sin moverte → sueltas, exhalas y entras un poco más. Empuja cuando el reloj marque 01:30, 00:50 y 00:10.",
+          "Pierna recta con toalla, izquierda · 2 ciclos. Tumbado boca arriba, con la otra pierna pegada al suelo. Sube la pierna recta tirando de la toalla hasta 6-7/10. 30 s quieto → 6 s empujando la toalla con la pierna, sin que se mueva → exhala y sube un poco más. Empuja cuando el reloj marque 00:50 y 00:10.",
+          "Pierna recta con toalla, derecha · igual: empuja cuando el reloj marque 00:50 y 00:10. Tirón u hormigueo detrás de la rodilla = nervio: no fuerces.",
+          "Pike de pie colgando, serie 1: pies juntos, rodillas bloqueadas y el peso en la parte delantera del pie. Deja colgar el tronco y la cabeza, sin rebotar. 30 s.",
+          "Pike de pie colgando, serie 2: igual, soltando un poco más en cada exhalación. 30 s.",
+          "Pancake · contraer-relajar, 3 ciclos. Straddle sentado, espalda recta: inclínate adelante desde la cadera hasta 6/10, sin pinchazo junto al pubis. 30 s quieto → 6 s empujando talones y piernas contra el suelo al 30-40 % → sueltas y entras más. Empuja cuando el reloj marque 01:30, 00:50 y 00:10.",
+          "Rana: rodillas abiertas, espinillas paralelas y antebrazos en el suelo. Deja caer la cadera hacia atrás y quédate quieto a 6/10. 90 s.",
+          "Flexor de cadera en zancada, izquierda: rodilla de atrás apoyada, aprieta fuerte el glúteo de atrás y lleva la pelvis adelante sin arquear la lumbar. 45 s.",
+          "Flexor de cadera en zancada, derecha: igual, con el glúteo de atrás apretado. 45 s.",
+          "Flexión pasiva de muñecas, serie 1: en cuadrupedia, dorso de las manos en el suelo y dedos hacia ti. Presión suave. 60 s.",
+          "Flexión pasiva de muñecas, serie 2: igual. 60 s.",
+          "Contraste en muñecas: frío (8-12 °C) 30 s y caliente (38-40 °C) 30 s, 2 ciclos. Termina en frío."
+        ],
+        breathing: "Respiración diafragmática: 4 s inhalando por la nariz y 6-8 s exhalando por la boca. En el contraer-relajar, respira normal mientras empujas (no aguantes el aire) y entra más al exhalar.",
+        errors: ["Redondear la espalda en el pike para llegar más abajo: el rango que cuenta es el de la cadera, con la espalda larga.", "Doblar las rodillas: si no llegas, apoya las manos más arriba (espinillas o unos libros), pero con las rodillas bloqueadas.", "Empujar al 100 % en el contraer-relajar: con 30-40 % basta. Más fuerte no da más rango y carga el tendón.", "Estirar la ingle por encima de 6/10 o con pinchazo junto al pubis."],
+        tips: ["Contraer-relajar solo en días alternos (lunes, miércoles y sábado): al menos 36 h entre sesiones.", "Intensidad 6-7/10: estirar más fuerte no mejora más el rango activo (Wyon, 2013).", "Tirón u hormigueo detrás de la rodilla: siéntate al borde de una silla con la rodilla estirada. Sube la cabeza mientras subes la punta del pie y bájala mientras la estiras, 10 veces.", "Hazlo con el cuerpo caliente, justo después del power: es cuando más rango se gana."],
+        alternatives: "Sin toalla: un cinturón o una camiseta. Si el pancake molesta en la ingle: mariposa suave sin peso, 90 s. Sin agua fría/caliente para el contraste: pack de gel frío 10 min."
       }
     ]
   },
